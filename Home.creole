@@ -1,6 +1,6 @@
 Projects
 
 
-* [Project A](Proj-A)
+* [Project A](https://github.com/jwalgran/temp-wiki-test/wiki/Proj-A)
 * Proj B
 * Proj C
