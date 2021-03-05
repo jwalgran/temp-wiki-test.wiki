@@ -1,6 +1,6 @@
 Projects
 
 
-* Proj A
+* [Project A](Project A)
 * Proj B
 * Proj C
